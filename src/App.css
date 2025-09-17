@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@theme {
+    --color-main: #1b1c1d;
+    --color-sidebar: #282a2c;
+
+    --color-hover: #3c3f42;
+    --color-active: #4d5155;
+    --color-gray: #a2a9b0;
+    --color-darker: #808080;
+    --color-lighter: #ccd0d3;
+    --color-light: #f9f9f9;
+    --color-scrollbar: #212324; 
+}
+
+@plugin 'tailwind-scrollbar';
+
+@font-face {
+    font-family: 'Google';
+    src: url('./assets/ProductSans-Regular.ttf');
+}
+* {
+    font-family: 'Google'
+}
